@@ -1,0 +1,5 @@
+student_system/
+    main.py
+    student.py
+    students.csv
+    student_details.json
