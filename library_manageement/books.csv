@@ -1,0 +1,5 @@
+book_id,title,author,available
+B001,The Hobbit,J.R.R. Tolkien,True
+B002,1984,George Orwell,False
+B003,Animal Farm,George Orwell,True
+B004,The Alchemist,Paulo Coelho,True
